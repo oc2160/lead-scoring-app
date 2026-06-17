@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Lead Score Card" icon-name="standard:lead">
+        <div class="slds-p-around_medium">
+
+            <p class="slds-text-heading_large slds-align_absolute-center">
+                Score: {score}
+            </p>
+
+            <p class="slds-align_absolute-center slds-m-top_small">
+                <lightning-badge label={category}>
+                </lightning-badge>
+            </p>
+
+            <lightning-progress-bar
+                value={score}
+                size="large"
+                class="slds-m-top_medium">
+            </lightning-progress-bar>
+
+        </div>
+    </lightning-card>
+</template>
